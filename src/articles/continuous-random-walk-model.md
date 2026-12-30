@@ -9,8 +9,6 @@ eleventyNavigation:
   parent: 'Articles'
 ---
 
-# Continuous random walk model
-
 *Work in progress.*
 
 $$\dfrac{\mathrm{d}}{\mathrm{d} t} \left( \dfrac{u^\prime_{\mathrm{f}i}}{\sigma_i} \right) = -\dfrac{1}{\tau_{\mathrm{L}i}} \dfrac{u^\prime_{\mathrm{f}i}}{\sigma_i} + \sqrt{\dfrac{2}{\tau_{\mathrm{L}i}}} \xi_i + \left( \dfrac{1}{1 + \mathrm{Stk}} \right) \dfrac{\partial}{\partial x_k} \left( \dfrac{\overline{u^{\prime}_{\mathrm{f}i} u^{\prime}_{\mathrm{f}k}}}{\sigma_i} \right)$$

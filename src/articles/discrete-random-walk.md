@@ -9,6 +9,4 @@ eleventyNavigation:
   parent: 'Articles'
 ---
 
-# Discrete random walk
-
 Work in progress.
