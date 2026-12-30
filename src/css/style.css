@@ -1,0 +1,159 @@
+/*Variables*/
+:root {
+    --off-white: #f2f0f0;
+    --oxford-blue: #002147;
+
+    --royal-blue: #1d42a6;
+    --light-blue: #b9d6f2;
+    --orange: #fb5607;
+
+    --content-width: 48rem;
+    --transition-time: 0.3s;
+    --radius: 12px;
+}
+
+/*Fonts*/
+/* roboto-regular - latin */
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: "Roboto";
+    font-style: normal;
+    font-weight: 400;
+    src: url("/fonts/roboto-v51-latin-regular.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* roboto-italic - latin */
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: "Roboto";
+    font-style: italic;
+    font-weight: 400;
+    src: url("/fonts/roboto-v51-latin-italic.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* roboto-700 - latin */
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: "Roboto";
+    font-style: normal;
+    font-weight: 700;
+    src: url("/fonts/roboto-v51-latin-700.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* roboto-700italic - latin */
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: "Roboto";
+    font-style: italic;
+    font-weight: 700;
+    src: url("/fonts/roboto-v51-latin-700italic.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* space-grotesk-regular - latin */
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: "Space Grotesk";
+    font-style: normal;
+    font-weight: 400;
+    src: url("/fonts/space-grotesk-v22-latin-regular.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* space-grotesk-700 - latin */
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: "Space Grotesk";
+    font-style: normal;
+    font-weight: 700;
+    src: url("/fonts/space-grotesk-v22-latin-700.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* jetbrains-mono-regular - latin */
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: "JetBrains Mono";
+    font-style: normal;
+    font-weight: 400;
+    src: url("../fonts/jetbrains-mono-v24-latin-regular.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/*Cascade*/
+html {
+    font-size: 1rem;
+    line-height: 1.7;
+    font-family: "Roboto", sans-serif;
+    box-sizing: border-box;
+    background: var(--off-white);
+    color: var(--oxford-blue);
+    transition: var(--transition-time);
+}
+@media screen and (max-width: 720px) {
+    html {
+        font-size: 0.9rem;
+    }
+}
+
+/*Links*/
+a {
+    transition: var(--transition-time);
+    color: var(--royal-blue);
+}
+a:hover {
+    color: var(--orange);
+}
+
+/*Headings*/
+h1 {
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 700;
+    font-size: 2.5rem;
+}
+h2 {
+    font-size: 1.5rem;
+    border-bottom: solid 1px;
+}
+h3 {
+    font-size: 1.25rem;
+}
+summary {
+    font-size: 1.25rem;
+}
+
+::selection {
+    color: var(--off-white);
+    background-color: var(--orange);
+}
+
+ul[data-article-list="true"] {
+    list-style-type: none;
+    padding: 0;
+}
+
+code {
+    font-family: "JetBrains Mono", monospace;
+    font-feature-settings:
+        "liga" 0,
+        "calt" 0;
+}
+
+/* Utilities */
+.wrapper {
+    margin-inline: auto;
+    margin-top: 0;
+    margin-bottom: 0;
+    padding: 2rem;
+    max-width: var(--content-width);
+    height: calc(100vh - 4rem + 0.1rem);
+}
+
+.breadcrumb {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+
+    display: inline-flex;
+}
+
+.footer {
+    padding-top: 4rem;
+    padding-bottom: 2rem;
+}

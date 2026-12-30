@@ -1,0 +1,2 @@
+/*
+    Content-Security-Policy: default-src 'none'; font-src 'self' unpkg.com; manifest-src 'self'; connect-src 'self'; img-src 'self'; style-src 'self' 'unsafe-inline' unpkg.com; base-uri 'self'; form-action 'self'

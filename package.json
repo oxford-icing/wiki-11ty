@@ -1,0 +1,13 @@
+{
+  "name": "matt-website",
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy"
+  },
+  "type": "module",
+  "dependencies": {
+    "@11ty/eleventy": "^3.2.0",
+    "@11ty/eleventy-navigation": "^1.0.5",
+    "katex": "^0.19.1"
+  }
+}

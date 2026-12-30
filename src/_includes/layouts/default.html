@@ -1,0 +1,22 @@
+{% extends "layouts/base.html" %} {% block content %}
+<header class="header">
+    {% set navPages = collections.all |
+    eleventyNavigationBreadcrumb(eleventyNavigation.key, { includeSelf: true
+    })%}
+    <ul class="breadcrumb">
+        {%- for entry in navPages %} {% if entry.url == page.url %}
+        <li>{{ entry.title }}</li>
+        {% else %}
+        <li><a href="{{ entry.url }}">{{ entry.title }}</a>&ensp;/&ensp;</li>
+        {% endif %} {%- endfor %}
+    </ul>
+    <h1>{{ title }}</h1>
+</header>
+{{ content | latex | safe }}
+<footer class="footer">
+    <small>
+        &copy; University of Oxford, 2026. Site built and maintained by
+        <a href="https://mattlenahan.co.uk">Matt Lenahan</a>.
+    </small>
+</footer>
+{% endblock %}

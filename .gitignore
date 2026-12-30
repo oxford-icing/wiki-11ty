@@ -1,0 +1,4 @@
+public
+*.zip
+
+node_modules
