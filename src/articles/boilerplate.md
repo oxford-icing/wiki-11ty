@@ -1,7 +1,8 @@
 ---
 title: 'Boilerplate'
 layout: 'layouts/default.html'
-tags: article
+tags:
+  - article
 eleventyNavigation:
   key: 'Boilerplate'
   parent: 'Articles'
